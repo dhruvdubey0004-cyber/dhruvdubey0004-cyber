@@ -1,5 +1,12 @@
 # 💫 About Me:
-Dhruv Dubey , 🎓 B.Tech CSE | IFTM University <br>🚀 Aspiring Fullstack Developer<br>Frontend Tech Stack : HTML5, CSS3, JavaScript , React.JS,📖 <br>Backend Tech Stack : Express.JS, Node.JS, <br>Database Tech Stack : MongoDB.
+👋 Hi, I'm Dhruv Dubey
+🎓 B.Tech CSE | IFTM University, Moradabad
+🚀 Full Stack Developer | MERN Stack
+
+Frontend : React.js, JavaScript, HTML5, CSS3, Tailwind CSS
+Backend : Node.js, Express.js, RESTful APIs, JWT Auth
+Database : MongoDB, Mongoose
+
 
 
 ## 🌐 Socials:
