@@ -3,8 +3,8 @@
 🎓 B.Tech CSE | IFTM University, Moradabad
 🚀 Full Stack Developer | MERN Stack
 
-Frontend : React.js, JavaScript, HTML5, CSS3, Tailwind CSS
-Backend : Node.js, Express.js, RESTful APIs, JWT Auth
+Frontend : React.js, JavaScript, HTML5, CSS3, Tailwind CSS</br>
+Backend : Node.js, Express.js, RESTful APIs, JWT Auth</br>
 Database : MongoDB, Mongoose
 
 
